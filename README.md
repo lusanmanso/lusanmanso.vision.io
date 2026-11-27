@@ -42,6 +42,7 @@ Se le ha aplicado filtros de sal y pimiento y otro de rotación. Después se ent
 <img width="591" height="544" alt="image" src="https://github.com/user-attachments/assets/589c7710-4e03-4348-9ace-c6504ebcdb52" />
 
 Precisión en el conjunto de prueba: 0.9849056603773585
+
 F1 score en el conjunto de prueba: 0.9692307692307692
 
 ### Multiclase 
