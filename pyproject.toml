@@ -15,6 +15,10 @@ dependencies = [
     "pillow",
     "jupyter",
     "ipykernel",
+    "pandas",
+    "seaborn",
+    "torchsummary",
+    "optuna",
 ]
 
 [project.scripts]
