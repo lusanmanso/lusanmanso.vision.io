@@ -23,6 +23,9 @@
 ## Entender el Dataset
 Primero tenemos que ver las características del dataset y que objetos usar. 
 
+## Limpieza de Datos 
+
+---
 
 ## Clasificadores 
 Probamos varias formas de clasificar el dataset para ver cual da mejor resultados.
@@ -41,9 +44,9 @@ Se le ha aplicado filtros de sal y pimiento y otro de rotación. Después se ent
 Precisión en el conjunto de prueba: 0.9849056603773585
 F1 score en el conjunto de prueba: 0.9692307692307692
 
-## Limpieza de Datos 
+### Multiclase 
 
+### Multietiqueta 
 
-## 
-
+## Conclusiones 
 
