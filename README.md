@@ -23,4 +23,9 @@
 Primero tenemos que ver las características del dataset y que objetos usar. 
 
 
+## Limpieza de Datos 
+
+
+## 
+
 
