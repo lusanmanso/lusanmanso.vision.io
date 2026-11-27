@@ -23,3 +23,6 @@ practica2/cards/
 .DS_Store
 .vscode/
 .idea/
+
+# Files
+PLAN.md
