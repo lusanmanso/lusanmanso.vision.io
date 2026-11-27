@@ -17,8 +17,9 @@
 
 ## Pasos a Seguir 
 1. [[#Entender el Dataset]]
-2. Probar diferentes clasificaciones 
-3. Comporbar que no sobrentrenamiento
+2. Limpieza de datos
+3. Probar diferentes clasificaciones 
+4. Comporbar que no sobrentrenamiento
 ## Entender el Dataset
 Primero tenemos que ver las características del dataset y que objetos usar. 
 
