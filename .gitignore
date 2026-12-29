@@ -15,6 +15,9 @@ venv/
 
 # Data & trained models
 practica2/cards/
+practica3/data/raw/
+practica3/data/processed/
+practica3/checkpoints/
 *.pt
 *.pth
 *.ckpt
